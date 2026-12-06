@@ -1,5 +1,68 @@
 [
   {
+    "title": "srbhr/Resume-Matcher",
+    "description": "The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support.",
+    "detail": "Participation: 3 issues",
+    "tags": [
+      "Issue ×3"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/srbhr/Resume-Matcher"
+      }
+    ],
+    "participation": [
+      {
+        "type": "issue",
+        "title": "[Feature]: AI optimization for all resume modules",
+        "url": "https://github.com/srbhr/Resume-Matcher/issues/852",
+        "state": "closed",
+        "date": "2026-06-05T14:28:13Z"
+      },
+      {
+        "type": "issue",
+        "title": "[Bug]: Simple list does not preserve line breaks or render as an automatic bullet list",
+        "url": "https://github.com/srbhr/Resume-Matcher/issues/851",
+        "state": "open",
+        "date": "2026-06-05T14:17:00Z"
+      },
+      {
+        "type": "issue",
+        "title": "[Bug]: Edit mode toggle states not persisted after saving",
+        "url": "https://github.com/srbhr/Resume-Matcher/issues/850",
+        "state": "closed",
+        "date": "2026-06-05T14:09:47Z"
+      }
+    ],
+    "last_activity": "2026-06-05T14:28:13Z"
+  },
+  {
+    "title": "gendu-amd/biliHoyoFairy",
+    "description": "B站(bilibili/哔哩哔哩)推荐流净化与屏蔽油猴脚本：屏蔽黑流量·引战·广告，按 标签/UP/UID/关键词(正则)/分区/时长/播放量 过滤 + 一键拉黑同步账号黑名单。",
+    "detail": "Participation: 1 PR",
+    "tags": [
+      "PR ×1",
+      "Fork"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/gendu-amd/biliHoyoFairy"
+      }
+    ],
+    "participation": [
+      {
+        "type": "pr",
+        "title": "feat(ui): 面板标题栏拆两行 + GitHub 仓库入口，右下角标新增简洁模式",
+        "url": "https://github.com/gendu-amd/biliHoyoFairy/pull/6",
+        "state": "closed",
+        "date": "2026-11-14T04:33:46Z"
+      }
+    ],
+    "last_activity": "2026-11-14T04:33:46Z"
+  },
+  {
     "title": "FXYXL/dafeiyu-coo-figure",
     "description": "基于 Live2D 模型制作的 Coopanion 桌面宠物/看板娘资源包：包含 多套装扮、3 种尺寸以及原生表情。（模型美术：b站--神宫凉子）",
     "detail": "Participation: 1 issue",
@@ -22,31 +85,6 @@
       }
     ],
     "last_activity": "2026-11-21T07:08:28Z"
-  },
-  {
-    "title": "gendu-amd/biliHoyoFairy",
-    "description": "B站(bilibili/哔哩哔哩)推荐流净化与屏蔽油猴脚本：屏蔽黑流量·引战·广告，按 标签/UP/UID/关键词(正则)/分区/时长/播放量 过滤 + 一键拉黑同步账号黑名单。",
-    "detail": "Participation: 1 PR",
-    "tags": [
-      "PR ×1",
-      "Fork"
-    ],
-    "links": [
-      {
-        "label": "GitHub",
-        "url": "https://github.com/gendu-amd/biliHoyoFairy"
-      }
-    ],
-    "participation": [
-      {
-        "type": "pr",
-        "title": "feat(ui): 面板标题栏拆两行 + GitHub 仓库入口，右下角标新增简洁模式",
-        "url": "https://github.com/gendu-amd/biliHoyoFairy/pull/6",
-        "state": "open",
-        "date": "2026-11-14T04:33:46Z"
-      }
-    ],
-    "last_activity": "2026-11-14T04:33:46Z"
   },
   {
     "title": "FuzzyLogic112/china-terrain-3d",
@@ -377,44 +415,6 @@
       }
     ],
     "last_activity": "2026-06-12T12:54:34Z"
-  },
-  {
-    "title": "srbhr/Resume-Matcher",
-    "description": "The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support.",
-    "detail": "Participation: 3 issues",
-    "tags": [
-      "Issue ×3"
-    ],
-    "links": [
-      {
-        "label": "GitHub",
-        "url": "https://github.com/srbhr/Resume-Matcher"
-      }
-    ],
-    "participation": [
-      {
-        "type": "issue",
-        "title": "[Feature]: AI optimization for all resume modules",
-        "url": "https://github.com/srbhr/Resume-Matcher/issues/852",
-        "state": "open",
-        "date": "2026-06-05T14:28:13Z"
-      },
-      {
-        "type": "issue",
-        "title": "[Bug]: Simple list does not preserve line breaks or render as an automatic bullet list",
-        "url": "https://github.com/srbhr/Resume-Matcher/issues/851",
-        "state": "open",
-        "date": "2026-06-05T14:17:00Z"
-      },
-      {
-        "type": "issue",
-        "title": "[Bug]: Edit mode toggle states not persisted after saving",
-        "url": "https://github.com/srbhr/Resume-Matcher/issues/850",
-        "state": "closed",
-        "date": "2026-06-05T14:09:47Z"
-      }
-    ],
-    "last_activity": "2026-06-05T14:28:13Z"
   },
   {
     "title": "epoch-lab/cuit-guide",

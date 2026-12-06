@@ -154,8 +154,8 @@
         "url": "https://github.com/igugyj/FunRadiusP"
       }
     ],
-    "stars": 1,
-    "pushed_at": "2026-11-25T09:51:47Z"
+    "stars": 0,
+    "pushed_at": "2026-12-03T12:19:48Z"
   },
   {
     "title": "github-feed-filter",
@@ -185,7 +185,7 @@
       }
     ],
     "stars": 0,
-    "pushed_at": "2026-10-29T06:28:36Z"
+    "pushed_at": "2026-12-04T09:50:21Z"
   },
   {
     "title": "igugyj.github.io",
@@ -217,7 +217,7 @@
       }
     ],
     "stars": 0,
-    "pushed_at": "2026-11-25T20:03:22Z"
+    "pushed_at": "2026-12-03T12:47:41Z"
   },
   {
     "title": "lx_console_lyrics",
@@ -234,6 +234,22 @@
     ],
     "stars": 0,
     "pushed_at": "2026-01-25T13:41:29Z"
+  },
+  {
+    "title": "Mail-bot",
+    "description": "Mail-based conversational bot with IMAP/SMTP and OpenAI-compatible LLM | 邮箱里面的鱼",
+    "detail": "Mail-based conversational bot with IMAP/SMTP and OpenAI-compatible LLM | 邮箱里面的鱼",
+    "tags": [
+      "Python"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/igugyj/Mail-bot"
+      }
+    ],
+    "stars": 0,
+    "pushed_at": "2026-12-05T17:10:59Z"
   },
   {
     "title": "miyousheAutoLike",
@@ -253,8 +269,8 @@
   },
   {
     "title": "MyBlog-demos",
-    "description": "MyBlog-demos",
-    "detail": "MyBlog-demos",
+    "description": "Git submodule: MyBlog-demos",
+    "detail": "Git submodule: MyBlog-demos",
     "tags": [
       "HTML"
     ],
@@ -269,8 +285,8 @@
   },
   {
     "title": "MyBlog-docs",
-    "description": "MyBlog-docs",
-    "detail": "MyBlog-docs",
+    "description": "Git submodule: MyBlog-docs",
+    "detail": "Git submodule: MyBlog-docs",
     "tags": [],
     "links": [
       {
@@ -283,8 +299,8 @@
   },
   {
     "title": "MyBlog-moments",
-    "description": "MyBlog-moments",
-    "detail": "MyBlog-moments",
+    "description": "Git submodule: MyBlog-moments",
+    "detail": "Git submodule: MyBlog-moments",
     "tags": [
       "HTML"
     ],
@@ -299,8 +315,8 @@
   },
   {
     "title": "MyBlog-posts",
-    "description": "MyBlog-posts",
-    "detail": "MyBlog-posts",
+    "description": "Git submodule: MyBlog-posts",
+    "detail": "Git submodule: MyBlog-posts",
     "tags": [
       "HTML"
     ],
@@ -315,8 +331,8 @@
   },
   {
     "title": "MyBlog-spec",
-    "description": "MyBlog-spec",
-    "detail": "MyBlog-spec",
+    "description": "Git submodule: MyBlog-spec",
+    "detail": "Git submodule: MyBlog-spec",
     "tags": [],
     "links": [
       {
@@ -325,7 +341,7 @@
       }
     ],
     "stars": 0,
-    "pushed_at": "2026-11-21T05:19:28Z"
+    "pushed_at": "2026-12-01T06:12:14Z"
   },
   {
     "title": "MyKokoro",
@@ -357,7 +373,7 @@
       }
     ],
     "stars": 0,
-    "pushed_at": "2026-11-24T07:27:13Z"
+    "pushed_at": "2026-11-29T04:37:55Z"
   },
   {
     "title": "ncmapi",
@@ -375,8 +391,8 @@
   },
   {
     "title": "PaceTrace",
-    "description": "A campus run management dashboard for personal use",
-    "detail": "A campus run management dashboard for personal use",
+    "description": "A CUIT campus run management dashboard for personal use",
+    "detail": "A CUIT campus run management dashboard for personal use",
     "tags": [
       "Python"
     ],
@@ -419,12 +435,12 @@
       }
     ],
     "stars": 0,
-    "pushed_at": "2026-09-06T15:54:18Z"
+    "pushed_at": "2026-12-01T05:56:06Z"
   },
   {
     "title": "Pelr",
-    "description": "Utility-oriented Windows desktop pet.",
-    "detail": "Utility-oriented Windows desktop pet.",
+    "description": "〔Paused〕Utility-oriented Windows desktop pet.",
+    "detail": "〔Paused〕Utility-oriented Windows desktop pet.",
     "tags": [
       "C++"
     ],
@@ -513,7 +529,7 @@
       }
     ],
     "stars": 0,
-    "pushed_at": "2026-11-29T04:14:36Z"
+    "pushed_at": "2026-12-06T04:33:52Z"
   },
   {
     "title": "simpleWinWebManager",
@@ -593,7 +609,7 @@
       }
     ],
     "stars": 2,
-    "pushed_at": "2026-11-28T12:46:30Z"
+    "pushed_at": "2026-12-05T08:46:18Z"
   },
   {
     "title": "SymbolSearch",
@@ -626,5 +642,21 @@
     ],
     "stars": 1,
     "pushed_at": "2026-08-14T10:19:33Z"
+  },
+  {
+    "title": "wubiVirtualKeyboard",
+    "description": "基于 PySide6 的桌面悬浮五笔键盘：按下按键时高亮对应键位，并显示该键的字根、键名字根、一级简码和分区信息。",
+    "detail": "基于 PySide6 的桌面悬浮五笔键盘：按下按键时高亮对应键位，并显示该键的字根、键名字根、一级简码和分区信息。",
+    "tags": [
+      "Python"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/igugyj/wubiVirtualKeyboard"
+      }
+    ],
+    "stars": 0,
+    "pushed_at": "2026-12-02T09:35:24Z"
   }
 ]
