@@ -43,7 +43,7 @@
       }
     ],
     "stars": 0,
-    "pushed_at": "2026-07-17T09:48:37Z"
+    "pushed_at": "2026-12-13T09:48:00Z"
   },
   {
     "title": "BackToTopDown",
@@ -155,12 +155,12 @@
       }
     ],
     "stars": 0,
-    "pushed_at": "2026-12-03T12:19:48Z"
+    "pushed_at": "2026-12-10T09:42:39Z"
   },
   {
     "title": "github-feed-filter",
-    "description": "Filter, collapse or hide GitHub feed cards by type, age the feed with time cutoff and auto-load. Fully configurable.",
-    "detail": "Filter, collapse or hide GitHub feed cards by type, age the feed with time cutoff and auto-load. Fully configurable.",
+    "description": "Filter, collapse or hide GitHub feed cards by type, block by keyword, age the feed with time cutoff and auto-load. Adds a Stargazers button on your own repositories. Fully configurable.",
+    "detail": "Filter, collapse or hide GitHub feed cards by type, block by keyword, age the feed with time cutoff and auto-load. Adds a Stargazers button on your own repositories. Fully configurable.",
     "tags": [
       "TypeScript"
     ],
@@ -171,7 +171,7 @@
       }
     ],
     "stars": 0,
-    "pushed_at": "2026-11-23T06:20:06Z"
+    "pushed_at": "2026-12-08T07:20:06Z"
   },
   {
     "title": "igugyj",
@@ -217,7 +217,7 @@
       }
     ],
     "stars": 0,
-    "pushed_at": "2026-12-03T12:47:41Z"
+    "pushed_at": "2026-12-10T01:02:20Z"
   },
   {
     "title": "lx_console_lyrics",
@@ -249,7 +249,7 @@
       }
     ],
     "stars": 0,
-    "pushed_at": "2026-12-05T17:10:59Z"
+    "pushed_at": "2026-12-06T06:59:11Z"
   },
   {
     "title": "miyousheAutoLike",
@@ -311,7 +311,7 @@
       }
     ],
     "stars": 0,
-    "pushed_at": "2026-11-25T09:52:06Z"
+    "pushed_at": "2026-12-10T09:42:21Z"
   },
   {
     "title": "MyBlog-posts",
@@ -327,7 +327,7 @@
       }
     ],
     "stars": 0,
-    "pushed_at": "2026-11-20T08:41:53Z"
+    "pushed_at": "2026-12-09T05:16:53Z"
   },
   {
     "title": "MyBlog-spec",
@@ -341,7 +341,7 @@
       }
     ],
     "stars": 0,
-    "pushed_at": "2026-12-01T06:12:14Z"
+    "pushed_at": "2026-12-08T15:45:59Z"
   },
   {
     "title": "MyKokoro",
@@ -373,7 +373,7 @@
       }
     ],
     "stars": 0,
-    "pushed_at": "2026-11-29T04:37:55Z"
+    "pushed_at": "2026-12-06T04:51:53Z"
   },
   {
     "title": "ncmapi",
@@ -402,7 +402,7 @@
         "url": "https://github.com/igugyj/PaceTrace"
       }
     ],
-    "stars": 0,
+    "stars": 1,
     "pushed_at": "2026-07-30T04:36:06Z"
   },
   {
@@ -499,7 +499,7 @@
       }
     ],
     "stars": 1,
-    "pushed_at": "2026-10-29T06:55:34Z"
+    "pushed_at": "2026-12-09T09:40:53Z"
   },
   {
     "title": "QuickTray",
@@ -529,7 +529,7 @@
       }
     ],
     "stars": 0,
-    "pushed_at": "2026-12-06T04:33:52Z"
+    "pushed_at": "2026-12-13T10:32:03Z"
   },
   {
     "title": "simpleWinWebManager",
@@ -577,7 +577,7 @@
       }
     ],
     "stars": 1,
-    "pushed_at": "2026-11-14T05:48:54Z"
+    "pushed_at": "2026-12-06T05:12:42Z"
   },
   {
     "title": "StickersManager",
@@ -609,7 +609,7 @@
       }
     ],
     "stars": 2,
-    "pushed_at": "2026-12-05T08:46:18Z"
+    "pushed_at": "2026-12-08T09:15:04Z"
   },
   {
     "title": "SymbolSearch",
