@@ -1,5 +1,60 @@
 [
   {
+    "title": "aliumutidiz/frame-rust",
+    "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
+    "detail": "Participation: 2 issues",
+    "tags": [
+      "Issue ×2"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/aliumutidiz/frame-rust"
+      }
+    ],
+    "participation": [
+      {
+        "type": "issue",
+        "title": "[Feature] Global monitor configuration: persist default monitor scope",
+        "url": "https://github.com/aliumutidiz/frame-rust/issues/3",
+        "state": "closed",
+        "date": "2026-12-19T08:25:59Z"
+      },
+      {
+        "type": "issue",
+        "title": "[Feature] Preview frame (cover) for local video wallpapers",
+        "url": "https://github.com/aliumutidiz/frame-rust/issues/2",
+        "state": "closed",
+        "date": "2026-12-19T08:22:56Z"
+      }
+    ],
+    "last_activity": "2026-12-19T08:25:59Z"
+  },
+  {
+    "title": "haoze-evolluling/DITING-Desktop",
+    "description": "Participation: 1 issue",
+    "detail": "Participation: 1 issue",
+    "tags": [
+      "Issue ×1"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/haoze-evolluling/DITING-Desktop"
+      }
+    ],
+    "participation": [
+      {
+        "type": "issue",
+        "title": "Feature Request: 规则命中显示",
+        "url": "https://github.com/haoze-evolluling/DITING-Desktop/issues/1",
+        "state": "open",
+        "date": "2026-12-17T07:10:07Z"
+      }
+    ],
+    "last_activity": "2026-12-17T07:10:07Z"
+  },
+  {
     "title": "srbhr/Resume-Matcher",
     "description": "The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support.",
     "detail": "Participation: 3 issues",
