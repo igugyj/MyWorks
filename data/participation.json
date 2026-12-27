@@ -1,5 +1,30 @@
 [
   {
+    "title": "amir1376/ab-download-manager-browser-integration",
+    "description": "Browser Integration for AB Download Manager App",
+    "detail": "Participation: 1 PR",
+    "tags": [
+      "PR ×1",
+      "Fork"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/amir1376/ab-download-manager-browser-integration"
+      }
+    ],
+    "participation": [
+      {
+        "type": "pr",
+        "title": "feat: add \"Ignore this website\" toggle to Quick Settings",
+        "url": "https://github.com/amir1376/ab-download-manager-browser-integration/pull/88",
+        "state": "open",
+        "date": "2026-12-21T07:59:30Z"
+      }
+    ],
+    "last_activity": "2026-12-21T07:59:30Z"
+  },
+  {
     "title": "aliumutidiz/frame-rust",
     "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
     "detail": "Participation: 2 issues",
